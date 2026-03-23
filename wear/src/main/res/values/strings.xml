@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartReply</string>
+    <string name="waiting_for_messages">Waiting for WhatsApp messages…</string>
+    <string name="reply_sent">Reply sent!</string>
+</resources>

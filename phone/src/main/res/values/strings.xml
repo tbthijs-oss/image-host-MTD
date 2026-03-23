@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartReply for WhatsApp</string>
+    <string name="notification_listener_explanation">SmartReply needs notification access to read incoming WhatsApp messages and generate smart reply suggestions for your watch.</string>
+    <string name="enable_notification_access">Enable Notification Access</string>
+    <string name="status_active">Active — listening for WhatsApp messages</string>
+    <string name="status_inactive">Inactive — notification access required</string>
+    <string name="api_key_hint">Claude API Key</string>
+    <string name="save">Save</string>
+</resources>
